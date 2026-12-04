@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Zendesk_Automation_Function_App": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7142",
+      "launchBrowser": false
+    }
+  }
+}
